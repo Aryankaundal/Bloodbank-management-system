@@ -91,16 +91,16 @@ http://127.0.0.1:8000/
 ## Screenshots
 
 ### Home Page
-![Home Page](screenshots/Home.png)
+![Home Page](Screenshots/Home.png)
 
 ### Registeration page
-![Registeration Page](screenshots/Register.png)
+![Registeration Page](Screenshots/Register.png)
 
 ### Donor Form
-![Donor Form](screenshots/Form.png)
+![Donor Form](Screenshots/Form.png)
 
 ### Database
-![Database](screenshots/db.png)
+![Database](Screenshots/db.png)
 ## Future Enhancements
 
 - Email notifications for blood requests
